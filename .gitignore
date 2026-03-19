@@ -1,0 +1,32 @@
+# Ambiente virtual
+venv/
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# EXCEÇÃO
+!.env.example
+
+# Arquivos de configuração sensíveis (Google OAuth)
+credentials.json
+token.json
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+
+# Logs
+*.log
+
+# ngrok
+ngrok.yml
