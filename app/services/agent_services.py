@@ -1,3 +1,5 @@
+# Cérebro do agente
+# persing de linguagem natural -> decisão -> ação real no sistema
 import json
 import os
 from dotenv import load_dotenv
@@ -50,9 +52,9 @@ def interpret_message(message: str):
             {"role": "user", "content": prompt}
         ]
     )
-
+    # extração da resposta -> pega o texto retornado pelo modelo
     content = response.choices[0].message.content
-
+    # limpeza de output -> remove formatação de código do LLM
     cleaned = content.replace("```json", "").replace("```", "").strip()
 
     decision = json.loads(cleaned)

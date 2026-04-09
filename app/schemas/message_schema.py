@@ -1,3 +1,4 @@
+# Pydantic: valida dados; converte tipos; garanti consistência.
 from pydantic import BaseModel
 
 class WhatsAppMessage(BaseModel):
